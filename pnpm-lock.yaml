@@ -192,8 +192,8 @@ importers:
         specifier: 1.7.2
         version: 1.7.2
       jsonata:
-        specifier: 2.3.0
-        version: 2.3.0
+        specifier: 2.3.3
+        version: 2.3.3
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -1852,8 +1852,8 @@ packages:
     resolution: {integrity: sha512-xd1uwUrKeIcJbsWhaoS3qAX4Ea8m0Mw0G5nlnAQvPT7TbZ5qaPdzBVTQia9KfyuyQm+nenfyjvzUDTRYHsC2sw==}
     engines: {node: '>= 8'}
 
-  jsonata@2.3.0:
-    resolution: {integrity: sha512-M2oCpvM32+f70iXmunUmrkASEfSuLkcr/CIZ2VTUOw4+ONSD7Pm9ecw8rocRlX2f/ev/sGgPLjInCZFop7Lhng==}
+  jsonata@2.3.3:
+    resolution: {integrity: sha512-F7YHWbFEsv0ar9Azybz7H//PnFeLxlTSPaHymY+UkH1CrF/KxDDFMogQuuTPzdkrn9fku/NI9K0K6rk3gb0tVQ==}
     engines: {node: '>= 8'}
 
   jsonc-morph@0.3.6:
@@ -4797,7 +4797,7 @@ snapshots:
 
   jsonata@2.2.1: {}
 
-  jsonata@2.3.0: {}
+  jsonata@2.3.3: {}
 
   jsonc-morph@0.3.6: {}
 
