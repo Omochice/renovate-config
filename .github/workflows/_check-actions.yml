@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
       - uses: aquaproj/aqua-installer@b8be739961814ee66b9e0d505f4d5de0d2eff047 # v4.1.2
         with:
-          aqua_version: v2.66.5
+          aqua_version: v2.66.6
       - name: Linting
         run: |
           shellcheck --version
