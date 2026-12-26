@@ -23,7 +23,7 @@
     "dedent": "1.7.2",
     "jsonata": "2.3.3",
     "npm-run-all2": "9.1.0",
-    "re2": "1.27.2",
+    "re2": "1.27.3",
     "renovate": "45.48.4",
     "sort-package-json": "4.2.1",
     "vitest": "5.1.2"
