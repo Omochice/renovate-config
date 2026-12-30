@@ -198,8 +198,8 @@ importers:
         specifier: 9.1.0
         version: 9.1.0
       re2:
-        specifier: 1.27.3
-        version: 1.27.3
+        specifier: 1.28.0
+        version: 1.28.0
       renovate:
         specifier: 45.55.0
         version: 45.55.0(supports-color@7.2.0)(typanion@3.14.0)
@@ -1713,6 +1713,11 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
+  install-artifact-from-github@1.8.2:
+    resolution: {integrity: sha512-Uau887qUh80TQuPmIORq+gm8uCbe7ea5X+NprRX5jPkczi9PxooQ9Djp7GIOt8wBO1mtexcAwOBB9IlAwHGEhw==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   is-arrayish@0.2.1:
     resolution: {integrity: sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg==}
 
@@ -2425,8 +2430,8 @@ packages:
     resolution: {integrity: sha512-bjhBWehTN+8J7Ch3PxCSvqySP/E2jh/pDKFy0kCNm/a4ZmkrtcsHw+/ziE7JCMVyB/iYuhzgc3mrY3gKp7JSRw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  re2@1.27.3:
-    resolution: {integrity: sha512-H9ikE0xGHDPINJcZR95zVGSnoBoxDCc1nArORNkdCngloaXaLdWw516yUXYhjx0Cwjq5niD8WgUCNOUniRrYoA==}
+  re2@1.28.0:
+    resolution: {integrity: sha512-C+p18zlpgLhGRUGoAgoZucSMn9NDISX/YBQt9ocy3Mb4UyNuIoAc4kK4t5lC/05IG4uOjmvr4/NFu8uty2YzlA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   read-package-json-fast@6.0.0:
@@ -2648,10 +2653,6 @@ packages:
 
   tar@8.1.10:
     resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
-    engines: {node: '>=22'}
-
-  tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
     engines: {node: '>=22'}
 
   tinybench@6.2.5:
@@ -4604,7 +4605,10 @@ snapshots:
 
   ini@6.0.0: {}
 
-  install-artifact-from-github@1.8.1: {}
+  install-artifact-from-github@1.8.1:
+    optional: true
+
+  install-artifact-from-github@1.8.2: {}
 
   is-arrayish@0.2.1: {}
 
@@ -5208,7 +5212,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.8
+      tar: 8.1.10
       tinyglobby: 0.2.17
       undici: 8.14.0
       which: 7.0.0
@@ -5404,9 +5408,9 @@ snapshots:
       node-gyp: 13.2.0
     optional: true
 
-  re2@1.27.3:
+  re2@1.28.0:
     dependencies:
-      install-artifact-from-github: 1.8.1
+      install-artifact-from-github: 1.8.2
       nan: 2.30.0
       node-gyp: 13.2.0
 
@@ -5803,8 +5807,6 @@ snapshots:
       yallist: 5.0.0
 
   tar@8.1.10: {}
-
-  tar@8.1.8: {}
 
   tinybench@6.2.5: {}
 
