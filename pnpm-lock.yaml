@@ -201,8 +201,8 @@ importers:
         specifier: 1.28.0
         version: 1.28.0
       renovate:
-        specifier: 45.56.3
-        version: 45.56.3(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.56.4
+        version: 45.56.4(supports-color@7.2.0)(typanion@3.14.0)
       sort-package-json:
         specifier: 4.2.1
         version: 4.2.1
@@ -2116,8 +2116,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.19:
-    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
+  minimatch@11.0.20:
+    resolution: {integrity: sha512-X7fy4MvfXcAfczUoo+PJm3HGgJQW6AeDXTjrfTSj3CQe7kWrSP34FataWix0jI5+nyhWFoLtnP9nuyKWjpOqhw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -2452,8 +2452,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.56.3:
-    resolution: {integrity: sha512-c44CR0odr4CO+WjVsGuTKIv7WYYYpTD/p0jAq5EnXjp5A1MMFFRDJBWTHnf7TXdDhwSZrJ1KVOh5q1CiG0klIA==}
+  renovate@45.56.4:
+    resolution: {integrity: sha512-f6qpGMIkBONo5IDf6YiRhp4cuvhuwu2C4/RT5G2dDoVSL/r39LtZWg45TbDJJRre2cnH1PD3z4WReyoQyjc5vw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2648,6 +2648,10 @@ packages:
 
   tar@8.1.10:
     resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
+    engines: {node: '>=22'}
+
+  tar@8.1.12:
+    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
     engines: {node: '>=22'}
 
   tinybench@6.2.5:
@@ -4225,7 +4229,7 @@ snapshots:
     dependencies:
       '@one-ini/wasm': 0.2.3
       commander: 15.1.0
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       verkit: 0.5.0
 
   email-addresses@5.0.0: {}
@@ -4442,7 +4446,7 @@ snapshots:
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -5119,7 +5123,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.0
 
-  minimatch@11.0.19:
+  minimatch@11.0.20:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.0
@@ -5460,7 +5464,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.56.3(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.56.4(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -5549,7 +5553,7 @@ snapshots:
       luxon: 3.7.2
       markdown-it: 15.1.1
       markdown-table: 3.1.0
-      minimatch: 11.0.19
+      minimatch: 11.0.20
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
@@ -5575,7 +5579,7 @@ snapshots:
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.10
+      tar: 8.1.12
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
       url-join: 6.0.1
@@ -5799,6 +5803,8 @@ snapshots:
       yallist: 5.0.0
 
   tar@8.1.10: {}
+
+  tar@8.1.12: {}
 
   tinybench@6.2.5: {}
 
