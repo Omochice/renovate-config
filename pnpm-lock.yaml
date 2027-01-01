@@ -201,8 +201,8 @@ importers:
         specifier: 1.28.0
         version: 1.28.0
       renovate:
-        specifier: 45.57.0
-        version: 45.57.0(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.57.3
+        version: 45.57.3(supports-color@7.2.0)(typanion@3.14.0)
       sort-package-json:
         specifier: 4.2.1
         version: 4.2.1
@@ -1951,8 +1951,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.0:
+    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -2116,8 +2116,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.20:
-    resolution: {integrity: sha512-X7fy4MvfXcAfczUoo+PJm3HGgJQW6AeDXTjrfTSj3CQe7kWrSP34FataWix0jI5+nyhWFoLtnP9nuyKWjpOqhw==}
+  minimatch@11.0.21:
+    resolution: {integrity: sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -2452,8 +2452,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.57.0:
-    resolution: {integrity: sha512-uIqUtC6OJWSWpzfm6/j60/mSUVEfnLrdecnZaCOVDzuP8pfYZb1UZs0ZRLbsIexkupdWSvvg/CTxVXwVhgwbyw==}
+  renovate@45.57.3:
+    resolution: {integrity: sha512-nOFNdfdTYlFM14sCU6Csk/QdaFjIhOcrKKAl9K/bsUC+LDyIn8fWYUmNk0IQxLgFccXyNks2fKQSR92k1YklKA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -4229,7 +4229,7 @@ snapshots:
     dependencies:
       '@one-ini/wasm': 0.2.3
       commander: 15.1.0
-      minimatch: 11.0.20
+      minimatch: 11.0.21
       verkit: 0.5.0
 
   email-addresses@5.0.0: {}
@@ -4446,7 +4446,7 @@ snapshots:
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.20
+      minimatch: 11.0.21
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -4782,7 +4782,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.0:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
@@ -5123,7 +5123,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.0
 
-  minimatch@11.0.20:
+  minimatch@11.0.21:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.0
@@ -5464,7 +5464,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.57.0(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.57.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -5551,9 +5551,9 @@ snapshots:
       jsonc-weaver: 0.3.1
       klona: 2.0.6
       luxon: 3.7.2
-      markdown-it: 15.1.1
+      markdown-it: 15.2.0
       markdown-table: 3.1.0
-      minimatch: 11.0.20
+      minimatch: 11.0.21
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
